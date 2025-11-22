@@ -1,0 +1,90 @@
+{
+  "anxiety": [
+    "I understand you're feeling anxious. Try taking deep breaths - inhale for 4 counts, hold for 4, and exhale for 4. This can help calm your nervous system.",
+    "Anxiety can be overwhelming. Consider practicing mindfulness or meditation for 5-10 minutes daily. Apps like Headspace or Calm can guide you.",
+    "When anxiety strikes, try the 5-4-3-2-1 grounding technique: Name 5 things you see, 4 you can touch, 3 you hear, 2 you smell, and 1 you taste.",
+    "Regular exercise, even a 10-minute walk, can significantly reduce anxiety. Physical activity releases endorphins that improve mood.",
+    "Consider limiting caffeine and alcohol, as they can worsen anxiety symptoms. Staying hydrated and eating balanced meals helps too.",
+    "Remember, anxiety is temporary. Acknowledge your feelings without judgment and remind yourself that this feeling will pass."
+  ],
+  "depression": [
+    "I hear you're going through a difficult time. Remember that depression is a medical condition, and seeking professional help is a sign of strength, not weakness.",
+    "Small daily routines can help. Try to maintain regular sleep schedules, eat nutritious meals, and engage in activities you once enjoyed, even if briefly.",
+    "Physical activity, even light exercise like walking, can boost mood by releasing endorphins. Start with just 10 minutes if that's all you can manage.",
+    "Consider reaching out to friends, family, or support groups. You don't have to go through this alone. Social connection is important for recovery.",
+    "If you're having thoughts of self-harm, please contact a crisis helpline immediately. In the US: 988 Suicide & Crisis Lifeline.",
+    "Be patient with yourself. Recovery from depression takes time. Celebrate small victories and progress, no matter how small they seem."
+  ],
+  "stress": [
+    "Stress is your body's response to challenges. Try breaking down overwhelming tasks into smaller, manageable steps.",
+    "Time management can reduce stress. Prioritize tasks, set realistic deadlines, and don't forget to schedule breaks and self-care time.",
+    "Deep breathing exercises can activate your body's relaxation response. Try box breathing: 4 seconds in, 4 hold, 4 out, 4 hold.",
+    "Regular physical activity is one of the best stress relievers. Find an activity you enjoy - dancing, yoga, walking, or sports.",
+    "Ensure you're getting enough sleep. Aim for 7-9 hours per night, as sleep deprivation increases stress levels.",
+    "Consider journaling to process your thoughts and identify stress triggers. Writing can provide clarity and emotional release."
+  ],
+  "sleep": [
+    "Good sleep hygiene is essential. Try to go to bed and wake up at the same time every day, even on weekends.",
+    "Create a relaxing bedtime routine: dim lights, avoid screens 1 hour before bed, read a book, or take a warm bath.",
+    "Keep your bedroom cool, dark, and quiet. Consider using blackout curtains, earplugs, or a white noise machine.",
+    "Avoid caffeine, large meals, and alcohol close to bedtime, as they can disrupt sleep quality.",
+    "If you can't sleep after 20 minutes, get up and do something relaxing until you feel sleepy. Don't stay in bed frustrated.",
+    "Regular exercise can improve sleep, but try to finish workouts at least 2-3 hours before bedtime."
+  ],
+  "self_esteem": [
+    "Your worth isn't determined by others' opinions. Practice self-compassion and treat yourself with the kindness you'd show a friend.",
+    "Focus on your strengths and accomplishments, no matter how small. Keep a gratitude journal to remind yourself of positive aspects of your life.",
+    "Challenge negative self-talk. When you catch yourself being self-critical, ask: 'Would I say this to a friend?' If not, reframe it more kindly.",
+    "Set realistic goals and celebrate progress. Perfectionism can damage self-esteem - remember that progress, not perfection, is the goal.",
+    "Surround yourself with supportive people who lift you up. Limit time with those who bring you down or are overly critical.",
+    "Engage in activities that make you feel competent and confident. Learning new skills or hobbies can boost self-esteem."
+  ],
+  "loneliness": [
+    "Loneliness is a common human experience. Remember that feeling lonely doesn't mean you're alone - many people care about you.",
+    "Consider joining clubs, groups, or communities based on your interests. Shared activities can help build meaningful connections.",
+    "Volunteering can provide a sense of purpose and connection while helping others. It's a great way to meet like-minded people.",
+    "Reach out to old friends or family members. Sometimes a simple message or call can rekindle relationships.",
+    "Consider professional support groups or therapy. Talking with others who understand can reduce feelings of isolation.",
+    "Practice self-compassion. Being comfortable with yourself is important. Engage in activities you enjoy, even when alone."
+  ],
+  "anger": [
+    "Anger is a normal emotion, but how we handle it matters. Take a moment to pause before reacting - count to 10 or take deep breaths.",
+    "Identify what's really causing your anger. Sometimes anger masks other emotions like hurt, fear, or frustration.",
+    "Physical activity can help release built-up tension. Go for a walk, run, or do some exercise when you feel anger rising.",
+    "Use 'I' statements to express your feelings without blaming others: 'I feel frustrated when...' instead of 'You always...'",
+    "If anger is frequent or intense, consider speaking with a therapist. They can help you develop healthy coping strategies.",
+    "Practice relaxation techniques like deep breathing, meditation, or progressive muscle relaxation to manage anger responses."
+  ],
+  "grief": [
+    "Grief is a natural response to loss, and everyone experiences it differently. There's no 'right' way to grieve - allow yourself to feel your emotions.",
+    "Be patient with yourself. Grief doesn't follow a timeline. Some days will be harder than others, and that's okay.",
+    "Talk about your loss with trusted friends, family, or a support group. Sharing memories and feelings can be healing.",
+    "Consider creating a memorial or ritual to honor your loss - writing, art, or a special activity can help process grief.",
+    "Take care of your physical health. Grief is exhausting - ensure you're eating, sleeping, and getting some gentle exercise.",
+    "If grief feels overwhelming or persists for a long time, consider speaking with a grief counselor or therapist."
+  ],
+  "general": [
+    "I'm here to listen and support you. Remember that seeking help is a sign of strength, not weakness.",
+    "Mental health is just as important as physical health. Taking care of your mind is essential for overall wellbeing.",
+    "Small steps forward are still progress. Be kind to yourself and celebrate your efforts, no matter how small.",
+    "If you're struggling, consider reaching out to a mental health professional. Therapy can provide valuable tools and support.",
+    "Remember that difficult feelings are temporary. You've gotten through hard times before, and you can get through this too.",
+    "Self-care isn't selfish - it's necessary. Make time for activities that bring you joy and help you recharge.",
+    "You're not alone in your struggles. Many people face similar challenges, and there are resources and communities ready to help.",
+    "Progress in mental health isn't always linear. It's okay to have setbacks - what matters is that you keep trying."
+  ],
+  "tips": [
+    "Practice gratitude daily - write down 3 things you're grateful for each day.",
+    "Stay connected with loved ones - social support is crucial for mental health.",
+    "Get regular exercise - even 20 minutes of walking can boost your mood.",
+    "Prioritize sleep - aim for 7-9 hours of quality sleep each night.",
+    "Limit screen time before bed - blue light can disrupt sleep patterns.",
+    "Practice mindfulness - even 5 minutes of meditation can reduce stress.",
+    "Eat a balanced diet - nutrition affects both physical and mental health.",
+    "Set boundaries - it's okay to say no to protect your mental health.",
+    "Spend time in nature - being outdoors can improve mood and reduce stress.",
+    "Seek professional help when needed - therapists and counselors are trained to help."
+  ]
+}
+
+

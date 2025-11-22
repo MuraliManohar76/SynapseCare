@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mental Health & Fitness Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>🧠 Mental Health & Fitness Assistant</h1>
+            <p class="subtitle">Your supportive companion for mental wellness and physical health</p>
+        </header>
+
+        <!-- Mode Selection -->
+        <div class="mode-selector">
+            <button class="mode-btn active" data-mode="mental" id="mental-btn">
+                <span class="icon">🧠</span>
+                <span>Mental Health</span>
+            </button>
+            <button class="mode-btn" data-mode="physical" id="physical-btn">
+                <span class="icon">💪</span>
+                <span>Physical Health</span>
+            </button>
+        </div>
+
+        <!-- Mental Health Chatbot Interface -->
+        <div class="chat-container" id="mental-chat">
+            <div class="chat-header">
+                <h2>Mental Health Chatbot</h2>
+                <p>I'm here to listen and provide support. How are you feeling today?</p>
+            </div>
+            <div class="chat-messages" id="chat-messages">
+                <div class="message bot-message">
+                    <div class="message-content">
+                        <p>Hello! I'm your mental health assistant. I'm here to listen and provide support. How are you feeling today? You can talk to me about anxiety, stress, depression, sleep issues, or any other mental health concerns.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="chat-input-container">
+                <input type="text" id="user-input" placeholder="Type your message here..." autocomplete="off">
+                <button id="send-btn">
+                    <span>Send</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                </button>
+            </div>
+            <div class="quick-suggestions">
+                <button class="suggestion-btn" data-suggestion="I'm feeling anxious">I'm feeling anxious</button>
+                <button class="suggestion-btn" data-suggestion="I'm stressed">I'm stressed</button>
+                <button class="suggestion-btn" data-suggestion="I'm feeling down">I'm feeling down</button>
+                <button class="suggestion-btn" data-suggestion="I can't sleep">I can't sleep</button>
+            </div>
+        </div>
+
+        <!-- Physical Health Interface -->
+        <div class="physical-container hidden" id="physical-interface">
+            <div class="physical-header">
+                <h2>Physical Health & Fitness</h2>
+                <p>Track your fitness journey and get personalized health tips</p>
+            </div>
+            
+            <div class="physical-grid">
+                <div class="physical-card">
+                    <div class="card-icon">🏃</div>
+                    <h3>Exercise Tracker</h3>
+                    <p>Log your daily workouts and track your progress</p>
+                    <button class="card-btn" onclick="openExerciseTracker()">Get Started</button>
+                </div>
+                
+                <div class="physical-card">
+                    <div class="card-icon">🥗</div>
+                    <h3>Nutrition Guide</h3>
+                    <p>Get personalized meal plans and nutrition tips</p>
+                    <button class="card-btn" onclick="openNutritionGuide()">Learn More</button>
+                </div>
+                
+                <div class="physical-card">
+                    <div class="card-icon">💤</div>
+                    <h3>Sleep Tracker</h3>
+                    <p>Monitor your sleep patterns and improve sleep quality</p>
+                    <button class="card-btn" onclick="openSleepTracker()">Track Sleep</button>
+                </div>
+                
+                <div class="physical-card">
+                    <div class="card-icon">💬</div>
+                    <h3>Fitness Chatbot</h3>
+                    <p>Ask questions about exercise, nutrition, and fitness</p>
+                    <button class="card-btn" onclick="openFitnessChat()">Chat Now</button>
+                </div>
+            </div>
+
+            <!-- Physical Health Chatbot (hidden by default) -->
+            <div class="chat-container hidden" id="physical-chat">
+                <div class="chat-header">
+                    <h2>Physical Health Chatbot</h2>
+                    <p>Ask me about exercise, nutrition, fitness routines, and more!</p>
+                </div>
+                <div class="chat-messages" id="physical-chat-messages">
+                    <div class="message bot-message">
+                        <div class="message-content">
+                            <p>Hello! I'm your physical health assistant. I can help you with exercise routines, nutrition advice, fitness goals, and general health tips. What would you like to know?</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="chat-input-container">
+                    <input type="text" id="physical-user-input" placeholder="Ask about exercise, nutrition, or fitness..." autocomplete="off">
+                    <button id="physical-send-btn">
+                        <span>Send</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Health Tips Section -->
+        <div class="health-tips">
+            <h3>💡 Daily Health Tip</h3>
+            <p id="daily-tip">Loading tip...</p>
+            <button id="refresh-tip">Get Another Tip</button>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/chatbot.js') }}"></script>
+</body>
+</html>
+
+
